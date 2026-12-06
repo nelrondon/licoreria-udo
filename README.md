@@ -31,11 +31,32 @@ Definir la propuesta inicial del sistema, el levantamiento de contexto organizac
 | [Integrante 3 — Modelado UML](docs/03-integrante-3-modelado-uml.md) | Modelo de Dominio (UML), Diagrama de Casos de Uso Principal (Mermaid / PlantUML) y especificaciones de casos de uso. | Integrante 3 |
 | [Integrante 4 — Informe y Defensa](docs/04-integrante-4-informe-defensa.md) | Estructura maestra del **Informe Avance-01**, matriz de coherencia y guion de diapositivas para la exposición. | Integrante 4 |
 
-## Cómo colaborar
+## Cómo colaborar (Flujo: Colaboradores + Ramas + PR)
 
-1. Clonar el repositorio:
+Trabajamos todos en el mismo repositorio usando **ramas por integrante** y **Pull Requests (PR)** hacia `main` (sin necesidad de forks):
+
+1. **Aceptar la invitación de colaborador** en GitHub (el líder agrega al equipo en **Settings → Collaborators**).
+2. **Clonar el repositorio** y entrar en la carpeta:
    ```bash
    git clone https://github.com/nelrondon/licoreria-udo.git
+   cd licoreria-udo
    ```
-2. Revisar [docs/00-plan-division-entregables.md](docs/00-plan-division-entregables.md) para asignar a cada integrante su bloque de trabajo.
-3. Editar o completar los borradores correspondientes dentro de `docs/` manteniendo consistencia en los nombres de los 4 actores y los 5 módulos.
+3. **Revisar el plan** en [docs/00-plan-division-entregables.md](docs/00-plan-division-entregables.md) para confirmar qué integrante toma cada bloque.
+4. **Crear tu rama propia** a partir de `main` antes de editar (cada integrante usa su rama):
+   - Integrante 1 (Contexto): `branch-context`
+   - Integrante 2 (Requisitos e H.U.): `branch-requirements`
+   - Integrante 3 (Modelado UML): `branch-models`
+   - Integrante 4 (Informe y Defensa): `branch-informe`
+
+   ```bash
+   git checkout main
+   git pull origin main
+   git checkout -b <nombre-de-tu-rama>
+   ```
+5. **Editar y guardar tus cambios** dentro de tu archivo asignado en `docs/`, manteniendo consistencia con los 4 actores y los 5 módulos:
+   ```bash
+   git add .
+   git commit -m "docs: avance de <tu-bloque>"
+   git push -u origin <nombre-de-tu-rama>
+   ```
+6. **Abrir un Pull Request (PR)** en GitHub desde tu rama hacia `main` para que el líder y el co-líder revisen y aprueben el *merge*.
