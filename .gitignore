@@ -1,0 +1,14 @@
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+.vscode/
+.idea/
+
+# Dependencias y artefactos futuros
+node_modules/
+dist/
+build/
+.env
+.env.*
